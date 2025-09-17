@@ -1,0 +1,40 @@
+*{
+    padding: 0px;
+    margin:0px;
+}
+
+/* .box{
+    height: 100px;
+    width: 100px;
+    padding: 5px;
+    border: 2px solid black;
+    margin: 3px;
+} */
+
+.boxes{
+     height: 100px;
+    width: 100px;
+    padding: 5px;
+    border: 2px solid black;
+    margin: 3px;
+    background-color: red;
+}
+
+.boxes1{
+     height: 100px;
+    width: 100px;
+    padding: 5px;
+    border: 2px solid black;
+    margin: 3px;
+    background-color: red;
+    margin: auto;
+}
+
+.boxes1:hover{
+     transition: margin-top 2s ease-in-out 0.2s;
+     border-radius: 50%;
+     text-align: center;
+    margin-top: 30px;
+    margin: auto;
+    box-shadow: 3px 3px 10px green;
+}

@@ -1,0 +1,73 @@
+.boxx{
+    height: 100px;
+    width: 300px;
+    background-color: blue;
+
+      /* animation-name: widthAnimation; */
+    /* animation-name: fontAnimation; */
+    /* animation-name: colorAnimation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse; */
+  /* orr */
+    animation:colorAnimation 2s ease-in 1s infinite reverse; 
+
+}
+h2{
+    color: red;
+}
+
+
+
+/* @keyframes fontAnimation{
+    from{
+        font-size: 20px;
+    }
+    to{
+        font-size: 40px;
+    }
+} */
+
+@keyframes widthAnimation{
+    from{
+        width:10px;
+        
+    }
+    to{
+       width: 400px;
+    }
+}
+
+@keyframes colorAnimation{
+    from{
+        background-color: blue;
+        color: white;
+        font-size: 20px;
+        width:10px;
+    }
+    to{
+        background-color: black;
+        color: greenyellow;
+        font-size: 40px;
+        width:400px;
+        border-radius: 5px;
+    }
+}
+
+@media(max-width: 200px){
+     h2{
+        color: hotpink;
+     }
+     p{
+        background-color: black;
+        color: greenyellow;
+        font-size: 5px;
+     }
+     .boxx{
+        width: 200px;
+        font-size: 10px;
+        color: green;
+     }
+}

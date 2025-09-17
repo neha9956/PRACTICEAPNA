@@ -1,0 +1,152 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#diff{
+    color: red;
+    background-color:#90ee90;
+    /* font-family:unset; */
+ 
+}
+
+
+button{
+    align-items: center;
+    background-color: brown;
+    color: white;
+    font-size: 15px;
+}
+#pra{
+    background-color: rgb(171, 138, 71);
+    color:#f0f8ff;
+    text-align: center;
+    font-weight: bolder;
+    text-decoration: rgb(57, 84, 204) underline;
+    text-decoration-style: solid double; 
+    line-height: 2.1;
+    letter-spacing: 1px;
+    font-family:   Arial;
+}
+#pra::first-line{
+    background-color: deeppink;
+    color:white;
+}
+
+.hed{
+    background-color: rgb(95, 143, 118);
+    color:#f0f8ff;
+    text-align: center;
+    font-weight: bolder;
+    text-decoration: rgb(70, 94, 203) underline;
+    text-decoration-style: solid double; 
+    line-height: 2.1;
+    letter-spacing: 1px;
+    font-family:   Arial, sans-serif;
+
+    
+}
+/* select krne pe color change hoga */
+.hed::selection{    
+       background-color: yellow;
+       color:black;
+}
+
+div p{
+    background-color: rgb(131, 47, 143);
+    color:#f0f8ff;
+    text-align: center;
+}
+
+span h1, h2{
+    text-align: center;
+}
+
+span h1, h2::first-letter{
+    color: red;
+}
+span h2, h1::first-letter{
+    color: blue;
+}
+
+
+/* p+h5{
+    background-color: hotpink;
+    color : white;
+    text-align : center;
+} */
+
+
+span > ul{
+    background-color: #90ee90;
+    color: red;
+    text-align: center;
+
+}
+
+span > ul:hover{
+    font-weight: bold;
+    color:green;
+    background-color: antiquewhite;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: blue underline;
+    font-size: 25px;
+}
+ 
+
+input[type]{
+    background-color: rgb(109, 159, 159);
+    color:blue;
+} 
+
+input[type="radio"]:checked + label{
+    color: red;
+    font-weight: bold;
+}
+
+
+
+
+.btn+button{
+    background-color: brown;
+    color: white;
+
+}
+
+.btn+button:active{
+        font-weight: bold;
+        font-size: 25px;
+        background-color: #90ee90;
+        color:white;
+        transform: 2s;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    background-color:red ;
+    display:inline-block;
+}
+.box:nth-of-type(2n+1){
+      background-color: #90ee90 !important;      
+                                            
+
+}
+
+.box:nth-of-type(2n+1){
+    background-color: #0c2eb5;
+    
+}
+
+div ul{
+    display: inline-block;
+     justify-content: space-evenly;
+
+}
+div ul li{
+    font-size: 20px;
+    background-color: burlywood;
+    color:brown;
+}
+
